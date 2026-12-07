@@ -1,0 +1,10 @@
+# Generated reports may contain machine-specific information.
+reports/*.txt
+reports/*.log
+!reports/.gitkeep
+
+# Never commit SSH private keys or local credentials.
+.ssh/
+id_*
+*.pem
+*.key

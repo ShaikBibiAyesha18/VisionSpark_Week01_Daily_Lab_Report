@@ -1,0 +1,6 @@
+2026-12-07 09:00:00 INFO Application started
+2026-12-07 09:05:00 INFO User logged in
+2026-12-07 09:10:00 WARN Disk space is getting low
+2026-12-07 09:15:00 ERROR Database connection failed
+2026-12-07 09:20:00 INFO Backup completed
+2026-12-07 09:25:00 ERROR Login service unavailable
