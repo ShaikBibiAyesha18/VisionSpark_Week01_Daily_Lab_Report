@@ -90,14 +90,13 @@ An empty log is valid and gives zero counts. A missing log is an input problem a
 
 The test suite prints PASS/SKIP messages based on the machine where it is run. Record the observed results here after running it; do not claim tests passed unless you ran them.
 
-- Test date/time (local): ____________________
-- Normal fixture counts: ____________________
-- Empty log exit status: ____________________
-- Missing log exit status: ____________________
-- Threshold equality result: ____________________
-- Below-current threshold result or skip reason: ____________________
-- Malformed threshold exit status: ____________________
-
+- Test date/time (local): 07-12-2026
+- Normal fixture counts: 3 INFO, 1 WARN, 2 ERROR
+- Empty log exit status: 0
+- Missing log exit status: 3 
+- Threshold equality result: PASS – 1% accepted at equality 
+- Below-current threshold result or skip reason: 0% threshold – warning generated, exit status 1
+- Malformed threshold exit status: 2 
 Attach or include one redacted report generated on your own machine if required by the assignment. Do not use fabricated system values.
 
 ## Proposed daily cron entry
